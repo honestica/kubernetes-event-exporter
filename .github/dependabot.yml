@@ -4,9 +4,22 @@ updates:
   directory: /
   schedule:
     interval: weekly
+    time: "02:00"
+    timezone: Europe/Paris
+    day: monday
   open-pull-requests-limit: 99
 - package-ecosystem: github-actions
   directory: /
   schedule:
     interval: weekly
+    time: "02:00"
+    timezone: Europe/Paris
+    day: monday
   open-pull-requests-limit: 99
+- package-ecosystem: docker
+  directory: "/"
+  schedule:
+    interval: weekly
+    time: "02:00"
+    timezone: Europe/Paris
+    day: monday
